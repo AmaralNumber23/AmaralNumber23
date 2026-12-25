@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://amaralnumber23.github.io/portfolio-profissional/">
-    <img src="./assets/profile-banner.svg" alt="Luis Gustavo Amaral Silva — Desenvolvimento Front-end, Engenharia da Computação e UI/UX Design" width="100%">
+    <img src="./assets/profile-banner.svg" alt="Luis Gustavo Amaral Silva — Formando em Engenharia da Computação, Desenvolvimento de Software e UI/UX Design" width="100%">
   </a>
 </p>
 
@@ -12,7 +12,7 @@
 
 ## Sobre mim
 
-Sou Luis Gustavo Amaral Silva, profissional com formação acadêmica em **Engenharia da Computação pela UNIFRAN (2021–2026)**, com atividades curriculares concluídas e colação de grau pendente.
+Sou Luis Gustavo Amaral Silva, **formando em Engenharia da Computação pela UNIFRAN (2021–2026)**, com atividades curriculares concluídas e colação de grau pendente.
 
 Desenvolvo projetos web, estudo desenvolvimento de software e aplico princípios de UI/UX para criar interfaces acessíveis, responsivas e intuitivas. Minha experiência em planejamento, compras, supervisão de produção e análise de processos fortalece minha visão de negócio e minha capacidade de resolver problemas.
 
@@ -57,7 +57,7 @@ Protótipo em desenvolvimento de automação de mensagens assistida por IA, com 
 ![Figma](https://img.shields.io/badge/Figma-333333?style=flat-square&logo=figma&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Power%20BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
 **Aprofundando conhecimentos:** Node.js, Express, PostgreSQL, MySQL, MongoDB, C# e .NET.
