@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="280" viewBox="0 0 1120 280" role="img" aria-labelledby="title desc">
+  <title id="title">Luis Gustavo Amaral Silva</title>
+  <desc id="desc">Desenvolvimento front-end, Engenharia da Computação e UI/UX Design. Identidade visual em azul-marinho e turquesa.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071222"/><stop offset=".62" stop-color="#10233e"/><stop offset="1" stop-color="#183c50"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#5eead4"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#91b9d0" opacity=".15"/></pattern>
+  </defs>
+  <rect x=".5" y=".5" width="1119" height="279" rx="24" fill="url(#bg)" stroke="#315273"/>
+  <rect x="780" y="16" width="324" height="248" rx="16" fill="url(#dots)"/>
+  <path d="M760 18H930l32 32h141M760 260H887l52-40h165M1018 18v45l68 68v129" fill="none" stroke="#4194a7" stroke-opacity=".24" stroke-width="1.5"/>
+  <path d="M907 40l97 56v112l-97 56-97-56V96z" fill="#0b1829" fill-opacity=".7" stroke="#54b9cd" stroke-opacity=".35" stroke-width="1.5"/>
+  <path d="M907 61l78 45v91l-78 45-78-45v-91z" fill="none" stroke="#61cdd4" stroke-opacity=".24"/>
+  <g fill="none" stroke="url(#accent)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M881 127l-24 24 24 24M934 127l24 24-24 24M917 119l-20 64"/>
+  </g>
+  <g fill="#65e3dc"><circle cx="930" cy="18" r="3"/><circle cx="1102" cy="50" r="3"/><circle cx="939" cy="220" r="3"/><circle cx="1086" cy="131" r="3"/></g>
+  <rect x="56" y="43" width="5" height="24" rx="2.5" fill="#5eead4"/>
+  <text x="76" y="61" fill="#a5d9e8" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" letter-spacing="3">DESENVOLVIMENTO DE SOFTWARE</text>
+  <text x="56" y="123" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="47" font-weight="700" letter-spacing="-1.25">Luis Gustavo Amaral Silva</text>
+  <text x="56" y="166" fill="#c5d8ed" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="400">Front-end · Engenharia da Computação · UI/UX</text>
+  <path d="M56 189h660" stroke="#4c7292" stroke-opacity=".52"/>
+  <g font-family="Arial,Helvetica,sans-serif" font-weight="600" font-size="16">
+    <rect x="56" y="211" width="172" height="36" rx="10" fill="#173849" stroke="#3c7684"/>
+    <text x="142" y="234" text-anchor="middle" fill="#b4f3e9">Franca, SP · Brasil</text>
+    <rect x="240" y="211" width="293" height="36" rx="10" fill="#122c48" stroke="#376183"/>
+    <text x="386.5" y="234" text-anchor="middle" fill="#d1e9ff">Desenvolvimento web e processos</text>
+  </g>
+</svg>
