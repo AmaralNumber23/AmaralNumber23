@@ -1,66 +1,65 @@
-Olá, meu nome é luis Gustavo Amaral Silva e sou um profissional apaixonado por tecnologia, 
-com experiência e formação na área de desenvolvimento web, UI/UX Design e engenharia da computação.
-Atualmente, estou no quarto ano da faculdade de Engenharia da Computação e venho consolidando meus conhecimentos através de 
-projetos práticos e atuação no mercado como desenvolvedor e designer.
+<h1 align="center">Luis Gustavo Amaral Silva</h1>
+<p align="center"><strong>Desenvolvimento de Software • Engenharia da Computação • UI/UX Design</strong></p>
+<p align="center">
+  <a href="https://amaralnumber23.github.io/portfolio-profissional/"><img alt="Portfólio profissional" src="https://img.shields.io/badge/Portfólio-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+  <img alt="Franca, SP, Brasil" src="https://img.shields.io/badge/Franca-SP%20%7C%20Brasil-2563EB?style=for-the-badge">
+</p>
 
-Minhas Qualificações
+## Sobre mim | About me
 
-✅ Formação Acadêmica:
+Sou profissional em transição para a área de tecnologia, com formação acadêmica em Engenharia da Computação pela UNIFRAN (2021–2026), atividades curriculares concluídas e colação de grau pendente.
 
-Cursando Engenharia da Computação (4º ano)
+Minha experiência em planejamento, compras, supervisão de produção e análise de processos complementa minha atuação em projetos de software. Busco transformar necessidades reais de negócio em soluções digitais intuitivas, eficientes e bem estruturadas.
 
+*Computer Engineering student with completed coursework, awaiting formal graduation. Interested in software development, user experience and process improvement.*
 
-✅ Experiência Profissional:
+**Objetivo profissional:** oportunidades de nível júnior em desenvolvimento front-end ou full stack, presenciais em Franca/SP ou remotas.
 
-UI & UX Designer e Web Developer, atuando como autônomo e freelancer
+## Tecnologias e ferramentas
 
-Experiência como auxiliar administrativo, 
-desenvolvendo habilidades organizacionais e analíticas
+**Front-end e design**
 
-Passagem pela empresa Spessoto
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Figma](https://img.shields.io/badge/Figma-333333?logo=figma&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?logo=wordpress&logoColor=white)
 
+**Versionamento e produtividade**
 
-✅ Habilidades Técnicas:
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 
-Desenvolvimento Front-end: HTML5, CSS3 (Flexbox, Grid), JavaScript, React
+**Em desenvolvimento:** Node.js, Express, PostgreSQL, MySQL, MongoDB, C# e .NET.
 
-UI/UX Design: Figma, Adobe XD, Design System, Prototipação
+**Competências complementares:** design responsivo, prototipação, análise de processos, Excel e Power BI.
 
-Desenvolvimento Back-end: Node.js, Express, Banco de Dados (MySQL, MongoDB)
+## Projetos em destaque
 
-Ferramentas & Versionamento: Git, GitHub, GitHub Pages
+| Projeto | Descrição | Acesso |
+| --- | --- | --- |
+| **Portfólio profissional** | Apresentação de trajetória, competências e projetos web. | [Site](https://amaralnumber23.github.io/portfolio-profissional/) · [Código](https://github.com/AmaralNumber23/portfolio-profissional) |
+| **Amaral Whats AI** | Projeto em desenvolvimento voltado à automação de mensagens com inteligência artificial. | [Código](https://github.com/AmaralNumber23/amaral-whats-ai) |
+| **Wildbeast** | Projeto de estudo de interfaces e layouts com CSS Grid. | [Código](https://github.com/AmaralNumber23/wildbeast) |
+| **FlexBlog** | Projeto de estudo de layouts responsivos com Flexbox. | [Código](https://github.com/AmaralNumber23/FlexBlog.github.oi) |
+| **Bikcraft** | Projeto de estudo de desenvolvimento web e design de interfaces. | [Código](https://github.com/AmaralNumber23/amaralnumber23.bikcraft.github.oi) |
 
-Análise de Dados: Excel avançado para manipulação de dados
+## Formação e desenvolvimento profissional
 
+- **Engenharia da Computação — UNIFRAN:** 2021–2026; colação de grau pendente.
+- **Front-end & UX/UI Design — Origamid:** 94 horas.
+- **Formação complementar:** CSS Grid, Flexbox, UI Design, Power BI e Segurança da Informação.
 
-✅ Projetos & Portfólio:
+## Experiência e diferenciais
 
-Meu portfólio está disponível no GitHub Pages: https://amaralnumber23.github.io/
+- Análise e melhoria de processos operacionais.
+- Planejamento, controle de produção e compras.
+- Supervisão de equipes e organização de fluxos de trabalho.
+- Visão integrada de tecnologia, experiência do usuário e necessidades de negócio.
 
-Projeto Flex Blog: https://amaralnumber23.github.io/FlexBlog.github.oi/
+## Contato
 
+Conheça meus projetos e minha trajetória no [portfólio profissional](https://amaralnumber23.github.io/portfolio-profissional/).
 
-✅ Cursos e Capacitações:
-
-Front End & UX/UI Design – Origamid (94h)
-
-Estudos constantes sobre desenvolvimento web, UI/UX e melhores práticas de design
-
-
-✅ Diferenciais:
-
-Experiência prática com criação de interfaces responsivas e acessíveis
-
-Capacidade de trabalhar com múltiplas tecnologias e adaptar-se a novos desafios
-
-Comprometido com aprendizado contínuo e evolução profissional
-
-
-Estou sempre em busca de oportunidades para aplicar minhas habilidades 
-e contribuir para projetos inovadores. 
-Caso tenha interesse em conhecer mais sobre meu trabalho ou discutir oportunidades, estou à disposição!
-
-<!---
-AmaralNumber23/AmaralNumber23 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p align="center"><sub>Aprendizado contínuo · Tecnologia aplicada · Melhoria de processos</sub></p>
