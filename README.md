@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://amaralnumber23.github.io/portfolio-profissional/">
-    <img src="./assets/profile-banner.svg" alt="Luis Gustavo Amaral Silva — Formando em Engenharia da Computação, Desenvolvimento de Software e UI/UX Design" width="100%">
+    <img src="./assets/profile-banner.svg" alt="Luis Gustavo Amaral Silva — Engenharia da Computação, Desenvolvimento de Software e UI/UX Design" width="100%">
   </a>
 </p>
 
@@ -12,7 +12,7 @@
 
 ## Sobre mim
 
-Sou Luis Gustavo Amaral Silva, **formando em Engenharia da Computação pela UNIFRAN (2021–2026)**, com requisitos acadêmicos concluídos e colação de grau pendente.
+Sou Luis Gustavo Amaral Silva, da área de **Engenharia da Computação (UNIFRAN, 2021–2026)**, com requisitos acadêmicos concluídos, TCC aprovado e 160 horas de estágios supervisionados aprovadas.
 
 Busco oportunidades júnior em **desenvolvimento de software (Front-end/Full Stack), análise de sistemas e QA/testes**. Minha experiência em processos, produção e automação me ajuda a entender necessidades reais de negócio, levantar requisitos e propor soluções digitais funcionais.
 
@@ -66,13 +66,13 @@ HTML, CSS, JavaScript, Git/GitHub, Figma, interfaces responsivas e WordPress.
 
 ## Formação e certificações
 
-- **Engenharia da Computação — UNIFRAN (2021–2026):** requisitos acadêmicos concluídos; colação de grau pendente.
+- **Engenharia da Computação — UNIFRAN (2021–2026):** requisitos acadêmicos concluídos, TCC e estágios supervisionados aprovados.
 - **Front-end & UX/UI Design — Origamid:** 94 horas.
 - **Formação complementar:** CSS Grid, Flexbox, UI Design, Power BI e Segurança da Informação.
 
 ## About me
 
-*Computer Engineering student with completed coursework, awaiting formal graduation. Interested in junior software development, systems analysis and QA roles. I combine web-development skills with practical experience in requirements, functional testing, automation and process improvement.*
+*Computer Engineering coursework completed at UNIFRAN (2021–2026). Interested in junior software development, systems analysis and QA roles. I combine web-development skills with practical experience in requirements, functional testing, automation and process improvement.*
 
 ---
 
