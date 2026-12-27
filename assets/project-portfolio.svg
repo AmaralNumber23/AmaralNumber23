@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="174" viewBox="0 0 1080 174" role="img" aria-label="Portfólio profissional: Apresentação digital e interfaces responsivas">
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0c172b"/><stop offset="1" stop-color="#17394b"/></linearGradient><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#bde5ff" opacity=".15"/></pattern></defs>
+<rect x="1" y="1" width="1078" height="172" rx="20" fill="url(#bg)" stroke="#32627b" stroke-width="2"/>
+<rect x="808" y="14" width="256" height="146" rx="14" fill="url(#dots)"/>
+<rect x="28" y="30" width="5" height="114" rx="2.5" fill="#5eead4"/>
+<text x="49" y="47" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" letter-spacing="2.5" fill="#a5f3fc">PROJETO WEB</text>
+<text x="49" y="91" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="700" fill="#f8fafc">Portfólio profissional</text>
+<text x="49" y="119" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#cbd5e1">Apresentação digital e interfaces responsivas</text>
+<text x="49" y="148" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#5eead4">HTML · CSS · JavaScript · GitHub Pages</text>
+<g stroke="#5eead4" stroke-opacity=".5" fill="#0c1b2d"><rect x="851" y="31" width="170" height="112" rx="10"/><path d="M851 53h170" fill="none"/><circle cx="865" cy="42" r="3" fill="#5eead4"/><circle cx="875" cy="42" r="3" fill="#60a5fa"/><circle cx="885" cy="42" r="3" fill="#94a3b8"/><rect x="865" y="66" width="53" height="37" rx="5" fill="#15394a"/><path d="M929 70h76M929 81h58M929 92h70M865 118h140M865 130h86" stroke-width="2" stroke-linecap="round"/></g>
+</svg>
