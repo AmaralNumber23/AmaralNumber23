@@ -12,72 +12,73 @@
 
 ## Sobre mim
 
-Sou Luis Gustavo Amaral Silva, **formando em Engenharia da Computação pela UNIFRAN (2021–2026)**, com atividades curriculares concluídas e colação de grau pendente.
+Sou Luis Gustavo Amaral Silva, **formando em Engenharia da Computação pela UNIFRAN (2021–2026)**, com requisitos acadêmicos concluídos e colação de grau pendente.
 
-Desenvolvo projetos web, estudo desenvolvimento de software e aplico princípios de UI/UX para criar interfaces acessíveis, responsivas e intuitivas. Minha experiência em planejamento, compras, supervisão de produção e análise de processos fortalece minha visão de negócio e minha capacidade de resolver problemas.
+Busco oportunidades júnior em **desenvolvimento de software (Front-end/Full Stack), análise de sistemas e QA/testes**. Minha experiência em processos, produção e automação me ajuda a entender necessidades reais de negócio, levantar requisitos e propor soluções digitais funcionais.
 
-**Objetivo:** atuar em desenvolvimento Front-end ou Full Stack Júnior, em Franca/SP ou remotamente.
+### Experiência que conecta tecnologia e negócios
+
+- **Rastreabilidade e análise de sistemas:** participação no projeto com a LCS na Carolla Ferraro, incluindo levantamento de requisitos, regras de negócio, testes funcionais e acompanhamento da integração entre sistemas.
+- **Liderança e melhoria de processos:** experiência com supervisão e treinamento de 28 colaboradores, mapeamento e padronização de processos operacionais.
+- **Engenharia da Computação:** 160 horas de estágios supervisionados na Polimaq Automação Industrial Ltda., com automação industrial, microcontroladores, sensores, redes e suporte técnico.
 
 ## Projetos selecionados
 
-### [Portfólio profissional](https://github.com/AmaralNumber23/portfolio-profissional)
+[![Portfólio profissional — HTML, CSS, JavaScript e GitHub Pages](./assets/project-portfolio.svg)](https://amaralnumber23.github.io/portfolio-profissional/)
 
-Meu principal projeto de apresentação profissional, reunindo trajetória, competências e trabalhos desenvolvidos. Construído com HTML, CSS e JavaScript, com temas sazonais e interações na interface.
+Site de apresentação profissional com navegação, projetos, experiências, temas sazonais e interações. O repositório inclui testes de interface e um protótipo local de API em Java (não executado pelo GitHub Pages).
 
-**Tecnologias:** HTML · CSS · JavaScript  
-[Visitar projeto online](https://amaralnumber23.github.io/portfolio-profissional/) · [Código-fonte](https://github.com/AmaralNumber23/portfolio-profissional)
+[**Demonstração online**](https://amaralnumber23.github.io/portfolio-profissional/) · [Código e documentação](https://github.com/AmaralNumber23/portfolio-profissional)
 
-### [Amaral Whats AI](https://github.com/AmaralNumber23/amaral-whats-ai)
+[![Amaral Whats AI — protótipo público com Node.js, JavaScript e SQLite](./assets/project-whats-ai.svg)](https://github.com/AmaralNumber23/amaral-whats-ai)
 
-Protótipo em desenvolvimento de automação de mensagens assistida por IA, com interface local, revisão de respostas, controles de autorização e ambiente de simulação. Não é um produto final; integrações reais dependem de configuração e consentimento.
+Protótipo público de automação de mensagens assistida por IA, com interface local, controles de autorização, revisão de respostas e modo de simulação. É um projeto em desenvolvimento; integrações reais exigem configuração, consentimento e verificação de segurança.
 
-**Tecnologias:** Node.js · JavaScript · SQLite  
-[Documentação e código-fonte](https://github.com/AmaralNumber23/amaral-whats-ai)
+[**Código e documentação pública**](https://github.com/AmaralNumber23/amaral-whats-ai)
 
-### Front-end e UI/UX
+### Projetos de estudo | Front-end e UI/UX
 
-| Projeto | Foco de aprendizado | Código |
+| Projeto | O que demonstra | Acesso |
 | :--- | :--- | :--- |
-| **Bikcraft** | Interface de bicicletas elétricas, layout e responsividade | [Repositório](https://github.com/AmaralNumber23/amaralnumber23.bikcraft.github.oi) |
-| **Wildbeast** | CSS Grid e organização de conteúdo | [Repositório](https://github.com/AmaralNumber23/wildbeast) |
-| **FlexBlog** | Flexbox e layouts responsivos | [Repositório](https://github.com/AmaralNumber23/FlexBlog.github.oi) |
+| **Bikcraft** | Interfaces, páginas de navegação e responsividade | [Demonstração](https://amaralnumber23.github.io/amaralnumber23.bikcraft.github.oi/) · [Código](https://github.com/AmaralNumber23/amaralnumber23.bikcraft.github.oi) |
+| **Wildbeast** | CSS Grid e organização de conteúdo | [Código](https://github.com/AmaralNumber23/wildbeast) |
+| **FlexBlog** | Flexbox e layouts responsivos | [Código](https://github.com/AmaralNumber23/FlexBlog.github.oi) |
 
 ## Tecnologias e ferramentas
 
-**Desenvolvimento web**
+**Desenvolvimento web e interfaces**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-
-**Design, versionamento e análise**
-
-![Figma](https://img.shields.io/badge/Figma-333333?style=flat-square&logo=figma&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-333333?style=flat-square&logo=figma&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 
-**Aprofundando conhecimentos:** Node.js, Express, PostgreSQL, MySQL, MongoDB, C# e .NET.
+HTML, CSS, JavaScript, Git/GitHub, Figma, interfaces responsivas e WordPress.
 
-## Experiência e formação
+**Sistemas, processos e qualidade:** levantamento de requisitos, regras de negócio, testes funcionais, documentação, ERP, Excel e Power BI.
 
-- **Engenharia da Computação — UNIFRAN (2021–2026):** atividades curriculares concluídas; colação de grau pendente.
+**Engenharia e infraestrutura:** automação industrial, microcontroladores, sensores, redes e suporte técnico.
+
+**Em aprofundamento:** React, Node.js, Express, C#/.NET, PostgreSQL, MySQL e MongoDB.
+
+## Formação e certificações
+
+- **Engenharia da Computação — UNIFRAN (2021–2026):** requisitos acadêmicos concluídos; colação de grau pendente.
 - **Front-end & UX/UI Design — Origamid:** 94 horas.
 - **Formação complementar:** CSS Grid, Flexbox, UI Design, Power BI e Segurança da Informação.
-- **Experiência profissional:** planejamento e controle de produção, compras, análise de processos, supervisão de equipes e melhoria contínua.
 
 ## About me
 
-*Computer Engineering student with completed coursework, awaiting formal graduation. I focus on front-end development, responsive interfaces and UX, combining technical learning with experience in process improvement and operations. Open to junior software development opportunities in Brazil or remotely.*
+*Computer Engineering student with completed coursework, awaiting formal graduation. Interested in junior software development, systems analysis and QA roles. I combine web-development skills with practical experience in requirements, functional testing, automation and process improvement.*
 
 ---
 
 <p align="center">
-  <strong>Vamos conectar?</strong><br>
+  <strong>Aberto a oportunidades em Franca/SP e trabalho remoto.</strong><br>
   <a href="https://www.linkedin.com/in/luis-gustavo-amaral-36426a328/">LinkedIn</a> ·
   <a href="https://amaralnumber23.github.io/portfolio-profissional/">Portfólio</a> ·
-  <a href="https://github.com/AmaralNumber23?tab=repositories">Projetos</a>
+  <a href="https://github.com/AmaralNumber23?tab=repositories">Repositórios</a>
 </p>
